@@ -2,14 +2,13 @@
 
 import { motion } from 'framer-motion'
 import Link from 'next/link'
-import { Github, Linkedin, Mail, Twitter } from 'lucide-react'
+import { Github, Linkedin, Mail, Target, Twitter } from 'lucide-react'
 
 export function Footer() {
   const socialLinks = [
-    { icon: Github, href: '#', label: 'GitHub' },
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Mail, href: '#', label: 'Email' },
+    { icon: Github, href: 'https://github.com/Abdurezak-Akmel', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/abdurezak-surur-039a45348/', label: 'LinkedIn'},
+    { icon: Mail, href: 'mailto:abduakmel16@gmail.com', label: 'Email'},
   ]
 
   const containerVariants = {
@@ -69,7 +68,7 @@ export function Footer() {
               Crafted with passion and modern web technologies
             </p>
             <p className="text-sm text-foreground/50">
-              &copy; {new Date().getFullYear()} All rights reserved.
+              &copy; {new Date().getFullYear()} 
             </p>
           </motion.div>
         </motion.div>

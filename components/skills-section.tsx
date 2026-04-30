@@ -12,12 +12,12 @@ const skills = [
   },
   {
     category: 'Backend',
-    items: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'REST APIs'],
+    items: ['Node.js', 'Express', 'PostgreSQL', 'MySQL', 'REST APIs'],
     color: 'from-accent to-accent/50',
   },
   {
     category: 'Tools & Platforms',
-    items: ['Git', 'Docker', 'VS Code', 'Figma', 'Vercel'],
+    items: ['Git/GitHub', 'VS Code/Cursor', 'Vercel', 'Supabase', 'Render', 'Postman'],
     color: 'from-secondary to-secondary/50',
   },
 ]

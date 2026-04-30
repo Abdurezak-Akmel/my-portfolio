@@ -14,7 +14,7 @@ export default function Home() {
       <Hero />
       <StatsCounter />
       <SkillsSection />
-      <TestimonialsSection />
+      {/* <TestimonialsSection /> */}
       <Footer />
     </main>
   )

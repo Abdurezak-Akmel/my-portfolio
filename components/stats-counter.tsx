@@ -59,10 +59,10 @@ export function StatsCounter() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
         >
-          <AnimatedStat end={50} label="Projects Completed" suffix="+" />
-          <AnimatedStat end={5} label="Years of Experience" suffix="+" />
-          <AnimatedStat end={30} label="Happy Clients" suffix="+" />
-          <AnimatedStat end={100} label="Satisfaction Rate" suffix="%" />
+          <AnimatedStat end={200} label="Students Thought" suffix="+" />
+          <AnimatedStat end={2} label="Years of Experience" suffix="" />
+          <AnimatedStat end={3} label="Programming Courses Delivered" suffix="+" />
+          <AnimatedStat end={70} label="Satisfaction Rate" suffix="%" />
         </motion.div>
       </div>
     </section>

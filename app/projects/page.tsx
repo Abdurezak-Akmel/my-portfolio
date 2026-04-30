@@ -12,10 +12,10 @@ import { Footer } from '@/components/footer'
 const projects = [
   {
     id: 1,
-    title: 'E-Commerce Platform',
-    description: 'A fully functional e-commerce platform with payment integration, product management, and real-time inventory tracking.',
-    technologies: ['Next.js', 'Stripe', 'PostgreSQL', 'Tailwind CSS'],
-    image: 'linear-gradient(135deg, from-primary/20 to-accent/20)',
+    title: 'Tutorial Management System',
+    description: 'A fully functional website used to manage online freemium and premium courses.',
+    technologies: ['React.js', 'Typescript', 'Tailwind CSS', 'Node.js', 'Express.js', 'PostgreSQL'],
+    image: '/Hanesha_Tech_Hero.png',
     github: '#',
     live: '#',
   },
