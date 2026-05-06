@@ -12,19 +12,19 @@ const contactMethods = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'hello@example.com',
-    href: 'mailto:hello@example.com',
+    value: 'abduakmel16@gmail.com',
+    href: 'mailto:abduakmel16@gmail.com',
   },
   {
     icon: Phone,
     label: 'Phone',
-    value: '+1 (555) 123-4567',
-    href: 'tel:+15551234567',
+    value: '+251 955 370 783',
+    href: 'tel:+251955370783',
   },
   {
     icon: MapPin,
     label: 'Location',
-    value: 'San Francisco, CA',
+    value: 'Addis Ababa, Ethiopia',
     href: '#',
   },
 ]
@@ -87,7 +87,7 @@ export default function ContactPage() {
                   <motion.a
                     href={method.href}
                     whileHover={{ y: -5 }}
-                    className="p-8 rounded-2xl bg-card border border-border/50 hover:border-primary/50 transition-all duration-300 group cursor-pointer"
+                    className="block h-full p-8 rounded-2xl bg-card border border-border/50 hover:border-primary/50 transition-all duration-300 group cursor-pointer"
                   >
                     <motion.div
                       className="mb-4 inline-block"

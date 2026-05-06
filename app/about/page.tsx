@@ -47,13 +47,13 @@ export default function AboutPage() {
                   About Me
                 </h1>
                 <p className="text-lg text-foreground/70 mb-6 leading-relaxed">
-                  I&apos;m a full-stack developer with a passion for creating beautiful, functional web applications. With a background in computer science and several years of hands-on experience, I specialize in building modern, performant solutions using the latest technologies.
+                  I&apos;m a full-stack developer with a passion for creating beautiful, functional web applications. With a background in computer engineering and passion for software development, I specialize in building modern, performant solutions using the latest technologies.
                 </p>
                 <p className="text-lg text-foreground/70 mb-6 leading-relaxed">
-                  My journey in web development started with a curiosity about how things work on the internet. Since then, I&apos;ve evolved into a skilled developer who combines technical expertise with creative problem-solving to deliver exceptional results.
+                  My journey in web development started with a curiosity about how C++ code worked behind the seen - it was the first language I learnt a bit. Since then, I&apos;ve evolved into a skilled developer who combines technical expertise with creative problem-solving to deliver exceptional results.
                 </p>
                 <p className="text-lg text-foreground/70 leading-relaxed">
-                  When I&apos;m not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing my knowledge with the community.
+                  When I&apos;m not coding, you can find me exploring new technologies, delivering coding lectures and sharing knowledge, or building projects that serve a big community.
                 </p>
               </div>
             </ScrollReveal>
@@ -75,7 +75,7 @@ export default function AboutPage() {
                   <div className="relative w-full h-full rounded-full bg-gradient-to-br from-primary/20 to-accent/20 border-2 border-primary/30 flex items-center justify-center">
                     <div className="text-center">
                       <div className="text-6xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-2">
-                        5+
+                        2+
                       </div>
                       <div className="text-foreground/70">Years of Experience</div>
                     </div>
@@ -127,10 +127,10 @@ export default function AboutPage() {
           <ScrollReveal>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               {[
-                { number: '50+', label: 'Projects Completed' },
-                { number: '30+', label: 'Happy Clients' },
-                { number: '5+', label: 'Years Experience' },
-                { number: '100%', label: 'Satisfaction Rate' },
+                { number: '4+', label: 'Projects Completed' },
+                { number: '150+', label: 'Satisfied Students' },
+                { number: '2+', label: 'Years Experience' },
+                { number: '70%', label: 'Satisfaction Rate' },
               ].map((stat, index) => (
                 <motion.div
                   key={index}

@@ -13,55 +13,28 @@ const projects = [
   {
     id: 1,
     title: 'Tutorial Management System',
-    description: 'A fully functional website used to manage online freemium and premium courses.',
+    description: 'A fully functional website used to manage online freemium and premium courses. Implements Role_Based Access Control (RBAC) with admin, user and guest roles. The tech stack used is the PERN stack.',
     technologies: ['React.js', 'Typescript', 'Tailwind CSS', 'Node.js', 'Express.js', 'PostgreSQL'],
     image: '/Hanesha_Tech_Hero.png',
-    github: '#',
-    live: '#',
+    github: 'https://github.com/Abdurezak-Akmel/tms-frontend.git',
+    live: 'https://habeshasoftwaretech.com/',
   },
   {
     id: 2,
-    title: 'Real-time Chat Application',
-    description: 'Modern chat application with real-time messaging, user authentication, and beautiful UI animations.',
-    technologies: ['React', 'Firebase', 'Framer Motion', 'Tailwind CSS'],
-    image: 'linear-gradient(135deg, from-accent/20 to-secondary/20)',
-    github: '#',
-    live: '#',
+    title: 'The Note Store Website Project',
+    description: 'A website build for teaching students software architecture and design. Has role-based access control with admin and user roles. Users make CRUD operations on notes and admins manage the system',
+    technologies: ['React', 'Context API', 'Typescript', 'Node.js', 'Express.js', 'PostgreSQL', 'Supabase', 'Render', 'Vercel'],
+    image: '/The_Note_Store_Website.png',
+    github: 'https://github.com/Abdurezak-Akmel/The-Note-Store-App-Frontend.git',
+    live: 'https://the-note-store-app-frontend.vercel.app/',
   },
   {
     id: 3,
-    title: 'Project Management Tool',
-    description: 'Collaborative project management tool with drag-and-drop boards, team collaboration, and task automation.',
-    technologies: ['Next.js', 'MongoDB', 'Socket.io', 'TypeScript'],
-    image: 'linear-gradient(135deg, from-secondary/20 to-primary/20)',
-    github: '#',
-    live: '#',
-  },
-  {
-    id: 4,
-    title: 'Analytics Dashboard',
-    description: 'Data visualization dashboard with interactive charts, real-time data updates, and comprehensive analytics.',
-    technologies: ['React', 'Recharts', 'D3.js', 'Node.js'],
-    image: 'linear-gradient(135deg, from-primary/20 to-secondary/20)',
-    github: '#',
-    live: '#',
-  },
-  {
-    id: 5,
-    title: 'Content Management System',
-    description: 'Headless CMS with flexible content modeling, rich text editing, and multi-language support.',
-    technologies: ['Next.js', 'Sanity', 'GraphQL', 'React Query'],
-    image: 'linear-gradient(135deg, from-accent/20 to-primary/20)',
-    github: '#',
-    live: '#',
-  },
-  {
-    id: 6,
-    title: 'AI-Powered Image Editor',
-    description: 'Web-based image editor with AI-powered features like background removal and smart filters.',
-    technologies: ['React', 'Canvas API', 'TensorFlow.js', 'AWS'],
-    image: 'linear-gradient(135deg, from-secondary/20 to-accent/20)',
-    github: '#',
+    title: 'Personal Portfolio Website',
+    description: 'Modern chat application with real-time messaging, user authentication, and beautiful UI animations.',
+    technologies: ['React', 'Firebase', 'Framer Motion', 'Tailwind CSS'],
+    image: '/Portfolio_Website.png',
+    github: 'https://github.com/Abdurezak-Akmel/my-portfolio.git',
     live: '#',
   },
 ]
@@ -108,7 +81,11 @@ export default function ProjectsPage() {
                   {/* Project Image */}
                   <div
                     className="h-48 rounded-lg mb-4 flex items-center justify-center relative overflow-hidden group"
-                    style={{ background: project.image }}
+                    style={{
+                      backgroundImage: `url(${project.image})`,
+                      backgroundSize: 'cover',
+                      backgroundPosition: 'center',
+                    }}
                   >
                     <motion.div
                       className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3"

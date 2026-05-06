@@ -28,7 +28,7 @@ export function Navigation() {
             className="flex-shrink-0"
           >
             <Link href="/" className="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              Abdu's Portfolio
+              Abdureazak's Portfolio
             </Link>
           </motion.div>
 
