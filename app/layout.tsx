@@ -17,21 +17,21 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Premium Portfolio',
+  title: "Abdurezak's Portfolio",
   description: 'A stunning, dynamic portfolio website showcasing projects, skills, and education',
-  generator: 'v0.app',
+  generator: 'Portfolio.app',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
+        url: '/logo-a.jpg',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/icon-dark-32x32.png',
+        url: '/logo-a.jpg',
         media: '(prefers-color-scheme: dark)',
       },
       {
-        url: '/icon.svg',
+        url: '/logo-a.jpg',
         type: 'image/svg+xml',
       },
     ],
