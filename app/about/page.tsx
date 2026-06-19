@@ -75,9 +75,9 @@ export default function AboutPage() {
                   <div className="relative w-full h-full rounded-full bg-gradient-to-br from-primary/20 to-accent/20 border-2 border-primary/30 flex items-center justify-center">
                     <div className="text-center">
                       <div className="text-6xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-2">
-                        2+
+                        Endless
                       </div>
-                      <div className="text-foreground/70">Years of Experience</div>
+                      <div className="text-foreground/70">Curiosity</div>
                     </div>
                   </div>
                 </div>
@@ -128,9 +128,9 @@ export default function AboutPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               {[
                 { number: '4+', label: 'Projects Completed' },
-                { number: '150+', label: 'Satisfied Students' },
-                { number: '2+', label: 'Years Experience' },
-                { number: '70%', label: 'Satisfaction Rate' },
+                { number: '150+', label: 'Students Mentoring' },
+                { number: 'Great', label: 'attention to details' },
+                { number: 'Focus', label: 'on professionalism.' },
               ].map((stat, index) => (
                 <motion.div
                   key={index}

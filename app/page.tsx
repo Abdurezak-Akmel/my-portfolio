@@ -3,7 +3,6 @@ import { AnimatedBackground } from '@/components/animated-background'
 import { Hero } from '@/components/hero'
 import { SkillsSection } from '@/components/skills-section'
 import { StatsCounter } from '@/components/stats-counter'
-// import { TestimonialsSection } from '@/components/testimonials-section'
 import { Footer } from '@/components/footer'
 
 export default function Home() {
@@ -14,7 +13,6 @@ export default function Home() {
       <Hero />
       <StatsCounter />
       <SkillsSection />
-      {/* <TestimonialsSection /> */}
       <Footer />
     </main>
   )

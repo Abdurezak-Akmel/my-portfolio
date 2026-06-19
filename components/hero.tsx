@@ -51,7 +51,7 @@ export function Hero() {
             as="h1"
             className="text-5xl md:text-7xl font-bold mb-4 leading-tight"
           >
-            Building Beautiful Digital Experiences
+            Hi, I'm Abdurezak, a passionate full-stack software developer. 
           </GradientText>
         </motion.div>
 
