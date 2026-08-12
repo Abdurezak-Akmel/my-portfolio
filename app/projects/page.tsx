@@ -18,7 +18,7 @@ import { Footer } from "@/components/footer";
 const projects = [
   {
     id: 1,
-    title: "Tutorial Management System",
+    title: "Tutorial Management System (LMS)",
     category: "Full-Stack / EdTech",
     description:
       "A comprehensive e-learning ecosystem featuring a refined Role-Based Access Control (RBAC) system. Empowers educators to manage both free and premium content with sub-millisecond route protection.",
@@ -31,7 +31,7 @@ const projects = [
   },
   {
     id: 2,
-    title: "The Note Store",
+    title: "The Note Store App",
     category: "Architecture / Design",
     description:
       "A pedagogical platform designed to teach software architecture and design for my students. Implements clean code principles and easy state management across heterogeneous services.",
@@ -52,6 +52,22 @@ const projects = [
     image: "/Portfolio_Website.png",
     github: "https://github.com/Abdurezak-Akmel/my-portfolio.git",
     live: "#",
+    featured: true,
+  },
+];
+
+const projects_2 = [
+  {
+    id: 1,
+    title: "BYD Official Website (Cloned)",
+    category: "Frontend / Static",
+    description:
+      "A cloned version of the official BYD website, built to demonstrate proficiency in frontend development and responsive design. Focuses on replicating the original site's layout, animations, and user experience.",
+    technologies: ["React", "Vite"],
+    image: "/byd_home_page.png",
+    github:
+      "https://github.com/Abdurezak-Akmel/cloned-byd-project-frontend.git",
+    live: "https://cloned-byd-project-frontend.vercel.app/",
     featured: true,
   },
 ];
@@ -170,6 +186,100 @@ export default function ProjectsPage() {
 
                   {/* Decorative Border Element */}
                   <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-accent scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500" />
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+
+          <ScrollReveal>
+            <div className="mt-28 mb-10 text-center">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest mb-5 border border-primary/20">
+                <Sparkles className="w-3 h-3" />
+                <span>Small Practice Projects</span>
+              </div>
+              <h2 className="text-3xl md:text-5xl font-black tracking-tight mb-4">
+                Small Practice
+                <span className="text-transparent bg-gradient-to-r from-primary to-accent bg-clip-text italic">
+                  {" "}
+                  Projects
+                </span>
+              </h2>
+              <p className="text-foreground/60 max-w-2xl mx-auto leading-relaxed">
+                A collection of focused concepts and UI experiments built to
+                sharpen interaction design, frontend craft, and product
+                thinking.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            {projects_2.map((project, index) => (
+              <ScrollReveal key={project.id} delay={index * 0.08}>
+                <div className="group relative flex h-full rounded-[2rem] border border-border/60 bg-gradient-to-br from-card/40 via-card/25 to-primary/5 backdrop-blur-md overflow-hidden shadow-[0_30px_80px_-30px_rgba(59,130,246,0.35)] transition-all duration-500 hover:border-primary/40 hover:-translate-y-1">
+                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(99,102,241,0.16),_transparent_38%),radial-gradient(circle_at_bottom_left,_rgba(20,184,166,0.12),_transparent_36%)]" />
+
+                  <div className="relative z-10 flex flex-col w-full p-6 md:p-7">
+                    <div className="flex items-center justify-between mb-5">
+                      <span className="px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-[10px] font-black uppercase tracking-[0.2em] text-primary">
+                        {project.category}
+                      </span>
+                      <div className="flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-foreground/40">
+                        <span className="inline-block w-2 h-2 rounded-full bg-accent" />
+                        Practice
+                      </div>
+                    </div>
+
+                    <div className="relative h-52 md:h-64 overflow-hidden rounded-2xl border border-border/60 mb-5">
+                      <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/10 to-transparent z-10" />
+                      <Image
+                        src={project.image}
+                        alt={project.title}
+                        fill
+                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                    </div>
+
+                    <h3 className="text-2xl font-black tracking-tight mb-3 group-hover:text-primary transition-colors">
+                      {project.title}
+                    </h3>
+
+                    <p className="text-foreground/70 text-sm leading-relaxed mb-6 flex-grow">
+                      {project.description}
+                    </p>
+
+                    <div className="flex flex-wrap gap-2 mb-6 lowercase font-mono">
+                      {project.technologies.map((tech, i) => (
+                        <span
+                          key={i}
+                          className="px-2.5 py-1 text-[10px] rounded-full bg-muted/60 border border-border/50 text-foreground/60"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+
+                    <div className="flex items-center gap-3 mt-auto">
+                      <motion.a
+                        href={project.github}
+                        whileHover={{ scale: 1.04 }}
+                        whileTap={{ scale: 0.98 }}
+                        className="inline-flex items-center gap-2 rounded-full border border-border bg-background/60 px-4 py-2 text-[10px] font-black uppercase tracking-[0.18em] text-foreground/80 transition-colors hover:border-primary/30 hover:text-primary"
+                      >
+                        <Github size={14} />
+                        Code
+                      </motion.a>
+
+                      <motion.a
+                        href={project.live}
+                        whileHover={{ scale: 1.04 }}
+                        whileTap={{ scale: 0.98 }}
+                        className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-primary to-accent px-4 py-2 text-[10px] font-black uppercase tracking-[0.18em] text-white shadow-lg shadow-primary/20"
+                      >
+                        Preview
+                        <ExternalLink size={14} />
+                      </motion.a>
+                    </div>
+                  </div>
                 </div>
               </ScrollReveal>
             ))}
