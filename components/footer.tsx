@@ -12,11 +12,11 @@ export function Footer() {
   ]
 
   const quickLinks = [
-    { name: 'Home', href: '/' },
-    { name: 'Projects', href: '/projects' },
-    { name: 'Experience', href: '/experience' },
-    { name: 'Education', href: '/education' },
-    { name: 'Contact', href: '/contact' },
+    { name: 'Home', href: '/#home' },
+    { name: 'Projects', href: '/#projects' },
+    { name: 'Experience', href: '/#experience' },
+    { name: 'Education', href: '/#education' },
+    { name: 'Contact', href: '/#contact' },
   ]
 
   return (

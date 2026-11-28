@@ -1,11 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Navigation } from '@/components/navigation'
-import { AnimatedBackground } from '@/components/animated-background'
 import { ScrollReveal } from '@/components/scroll-reveal'
 import { FloatingCard } from '@/components/floating-card'
-import { Footer } from '@/components/footer'
 import { Code2, Zap, Heart, Target } from 'lucide-react'
 
 const values = [
@@ -31,13 +28,9 @@ const values = [
   },
 ]
 
-export default function AboutPage() {
+export function AboutContent({ showStats = true }: { showStats?: boolean }) {
   return (
-    <main className="relative min-h-screen">
-      <AnimatedBackground />
-      <Navigation />
-
-      <section className="pt-32 pb-20">
+    <section id="about" className="scroll-mt-24 pt-32 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Hero Section */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20 items-center">
@@ -124,33 +117,32 @@ export default function AboutPage() {
           </motion.div>
 
           {/* Stats Section */}
-          <ScrollReveal>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              {[
-                { number: '4+', label: 'Projects Completed' },
-                { number: '150+', label: 'Students Mentoring' },
-                { number: 'Great', label: 'attention to details' },
-                { number: 'Focus', label: 'on professionalism.' },
-              ].map((stat, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: index * 0.1 }}
-                  className="p-6 rounded-xl bg-card border border-border/50 text-center"
-                >
-                  <div className="text-3xl md:text-4xl font-bold text-transparent bg-gradient-to-r from-primary to-accent bg-clip-text mb-2">
-                    {stat.number}
-                  </div>
-                  <div className="text-sm text-foreground/70">{stat.label}</div>
-                </motion.div>
-              ))}
-            </div>
-          </ScrollReveal>
+          {showStats && (
+            <ScrollReveal>
+              <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
+                {[
+                  { number: '4+', label: 'Projects Completed' },
+                  { number: '150+', label: 'Students Mentoring' },
+                  { number: 'Great', label: 'attention to details' },
+                  { number: 'Focus', label: 'on professionalism.' },
+                ].map((stat, index) => (
+                  <motion.div
+                    key={index}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ delay: index * 0.1 }}
+                    className="rounded-xl border border-border/50 bg-card p-6 text-center"
+                  >
+                    <div className="mb-2 bg-gradient-to-r from-primary to-accent bg-clip-text text-3xl font-bold text-transparent md:text-4xl">
+                      {stat.number}
+                    </div>
+                    <div className="text-sm text-foreground/70">{stat.label}</div>
+                  </motion.div>
+                ))}
+              </div>
+            </ScrollReveal>
+          )}
         </div>
       </section>
-
-      <Footer />
-    </main>
   )
 }

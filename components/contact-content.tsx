@@ -1,11 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import Link from 'next/link'
-import { Navigation } from '@/components/navigation'
-import { AnimatedBackground } from '@/components/animated-background'
 import { ScrollReveal } from '@/components/scroll-reveal'
-import { Footer } from '@/components/footer'
 import { Mail, Phone, MapPin, Send, MessageSquare, Linkedin, Github, ExternalLink, Sparkles, Zap, Clock, Globe } from 'lucide-react'
 
 const contactMethods = [
@@ -43,13 +39,9 @@ const socialLinks = [
   { icon: Github, label: 'GitHub', href: 'https://github.com/Abdurezak-Akmel', color: 'hover:text-gray-400' },
 ]
 
-export default function ContactPage() {
+export function ContactContent() {
   return (
-    <main className="relative min-h-screen">
-      <AnimatedBackground />
-      <Navigation />
-
-      <section className="pt-32 pb-24">
+    <section id="contact" className="scroll-mt-24 pt-32 pb-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center mb-20">
@@ -161,10 +153,7 @@ export default function ContactPage() {
             </div>
           </ScrollReveal>
         </div>
-      </section>
-
-      <Footer />
-    </main>
+    </section>
   )
 }
 

@@ -1,11 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Navigation } from '@/components/navigation'
-import { AnimatedBackground } from '@/components/animated-background'
 import { ScrollReveal } from '@/components/scroll-reveal'
 import { FloatingCard } from '@/components/floating-card'
-import { Footer } from '@/components/footer'
 
 const education = [
   {
@@ -51,13 +48,13 @@ const skills = [
   'Software Documentation and SRS Outline',
 ]
 
-export default function EducationPage() {
+export function EducationContent({
+  showSkills = true,
+}: {
+  showSkills?: boolean;
+}) {
   return (
-    <main className="relative min-h-screen">
-      <AnimatedBackground />
-      <Navigation />
-
-      <section className="pt-32 pb-20">
+    <section id="education" className="scroll-mt-24 pt-32 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center mb-16">
@@ -132,8 +129,8 @@ export default function EducationPage() {
             </div>
           </div>
 
-          {/* Skills Section */}
-          <ScrollReveal>
+          {showSkills && (
+            <ScrollReveal>
             <div>
               <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
                 Technical Skills
@@ -157,11 +154,9 @@ export default function EducationPage() {
                 ))}
               </motion.div>
             </div>
-          </ScrollReveal>
+            </ScrollReveal>
+          )}
         </div>
-      </section>
-
-      <Footer />
-    </main>
+    </section>
   )
 }

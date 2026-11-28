@@ -1,11 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Navigation } from '@/components/navigation'
-import { AnimatedBackground } from '@/components/animated-background'
 import { ScrollReveal } from '@/components/scroll-reveal'
 import { FloatingCard } from '@/components/floating-card'
-import { Footer } from '@/components/footer'
 import { Briefcase, Calendar, Building2, Code2, Sparkles } from 'lucide-react'
 
 const experience = [
@@ -51,13 +48,15 @@ const skills = [
   'Generic and Agentic AI agents'
 ]
 
-export default function ExperiencePage() {
+export function ExperienceContent({
+  showSkills = true,
+  showCallToAction = true,
+}: {
+  showSkills?: boolean;
+  showCallToAction?: boolean;
+}) {
   return (
-    <main className="relative min-h-screen">
-      <AnimatedBackground />
-      <Navigation />
-
-      <section className="pt-32 pb-20">
+    <section id="experience" className="scroll-mt-24 pt-32 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center mb-16">
@@ -139,8 +138,8 @@ export default function ExperiencePage() {
             </div>
           </div>
 
-          {/* Skills Section */}
-          <ScrollReveal>
+          {showSkills && (
+            <ScrollReveal>
             <div className="mt-32">
               <div className="flex items-center justify-center gap-3 mb-8 text-center">
                 <div className="h-px w-12 bg-primary/30" />
@@ -171,9 +170,11 @@ export default function ExperiencePage() {
                 ))}
               </div>
             </div>
-          </ScrollReveal>
+            </ScrollReveal>
+          )}
 
-          <ScrollReveal>
+          {showCallToAction && (
+            <ScrollReveal>
             <div className="mt-20 p-8 rounded-3xl bg-gradient-to-br from-primary/10 via-accent/5 to-transparent border border-primary/20 text-center">
               <Sparkles className="w-12 h-12 text-primary mx-auto mb-4 animate-pulse" />
               <h3 className="text-2xl font-bold mb-2">Looking for a Full-Stack Expert?</h3>
@@ -181,7 +182,7 @@ export default function ExperiencePage() {
                 I'm currently available for interesting freelance projects or full-time opportunities.
               </p>
               <motion.a
-                href="/contact"
+                href="/#contact"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-primary-foreground font-bold hover:shadow-lg hover:shadow-primary/20 transition-all"
@@ -189,12 +190,10 @@ export default function ExperiencePage() {
                 Let's Talk
               </motion.a>
             </div>
-          </ScrollReveal>
+            </ScrollReveal>
+          )}
         </div>
-      </section>
-
-      <Footer />
-    </main>
+    </section>
   )
 }
 
